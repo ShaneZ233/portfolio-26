@@ -1,144 +1,195 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Chengsheng Zhao UX design portfolio homepage with selected case studies."
-    />
-    <title>Chengsheng Zhao | UX Designer</title>
-    <link rel="stylesheet" href="./homepage.css" />
-  </head>
-  <body>
-    <header class="home-nav">
-      <a class="brand" href="./index.html" aria-label="Chengsheng Zhao homepage">
-        <img src="./assets/nav-mark.svg" alt="" aria-hidden="true" />
-        <span><b>Chengsheng Zhao</b> <em>- UX Designer</em></span>
-      </a>
-      <nav aria-label="Primary navigation">
-        <a href="#work" aria-label="Work">
-          <span class="nav-label">Work</span>
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-            <path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z" />
-            <path d="M3 12h18" />
-            <path d="M12 12v2" />
-          </svg>
-        </a>
-        <a href="./about.html" aria-label="About">
-          <span class="nav-label">About</span>
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="5" />
-            <path d="M20 21a8 8 0 0 0-16 0" />
-          </svg>
-        </a>
-        <a href="https://drive.google.com/file/d/1ox3oCSII4UHzKFThOGGNk9xDK1VFZd1A/view?usp=sharing" target="_blank" rel="noreferrer" aria-label="Resume">
-          <span class="nav-label">Resume</span>
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
-            <path d="M14 2v4a2 2 0 0 0 2 2h4" />
-            <path d="M10 9H8" />
-            <path d="M16 13H8" />
-            <path d="M16 17H8" />
-          </svg>
-        </a>
-      </nav>
-    </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f5">
+  <meta name="description" content="Chengsheng Zhao, UX designer. Explore five projects in travel, social connection, e-commerce, AI tools and healthcare.">
+  <title>Chengsheng Zhao — UX Designer</title>
+  <link rel="icon" href="./assets/nav-mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="./assets/type/dm-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="./navigation.css">
+  <link rel="stylesheet" href="./homepage.css">
+  <script defer src="./homepage.js"></script>
+</head>
+<body id="top">
+  <header class="portfolio-nav">
+    <a class="signature" href="#top" aria-label="Chengsheng Zhao homepage">
+      <img src="./assets/nav-mark.svg" alt="" width="27" height="27">
+      <span>Chengsheng <span class="surname">Zhao</span></span>
+    </a>
+    <nav aria-label="Portfolio">
+      <a href="#work">Work</a>
+      <a href="./about.html">About</a>
+      <a class="resume" href="https://drive.google.com/file/d/1ox3oCSII4UHzKFThOGGNk9xDK1VFZd1A/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume <img src="./assets/icons/open.svg" alt=""></a>
+    </nav>
+  </header>
 
-    <main class="home-shell">
-      <section id="about" class="intro-section">
-        <h1>
-          UX Designer exploring
-          <span>immersive storytelling</span>
-          <wbr />
-          <br class="mobile-title-break" />
-          and
-          <br class="mobile-title-break" />
-          <span>human-centric design</span>
-          <wbr />
-          <br class="mobile-title-break" />
-          to craft engaging and
-          <br class="mobile-title-break" />
-          intuitive digital
-          <br class="mobile-title-break" />
-          experiences.
-        </h1>
-        <div class="intro-actions">
-          <a class="touch-button" href="mailto:shanezhao.studio@gmail.com">Get in Touch</a>
-          <p class="availability"><i aria-hidden="true"></i>Open to New Opportunities</p>
-        </div>
-      </section>
+  <main>
+    <section class="intro" aria-labelledby="hello">
+      <h1 id="hello" aria-label="Hi, I’m Chengsheng. A UX designer who loves storytelling.">
+        <span class="line">Hi, <a class="portrait" href="./about.html" aria-label="About me"><img src="./assets/home/chengsheng.webp" alt="" width="296" height="296"></a> I’m Chengsheng.</span>
+        <span class="line">A UX <img class="pointer" src="./assets/home/pointer.webp" alt="" width="300" height="367"> designer who</span>
+        <span class="line">loves <img class="slate" src="./assets/home/clapper.webp" alt="" width="300" height="333"> storytelling.</span>
+      </h1>
+      <p class="availability"><img src="./assets/icons/dot.svg" alt="">Open to new opportunities</p>
+      <a class="explore" href="#work"><img src="./assets/icons/down.svg" alt="">Scroll to explore</a>
+    </section>
 
-      <section id="work" class="case-section">
-        <div class="section-copy">
-          <h2>Case Studies</h2>
-          <p>
-            Designed a new feature for tourists to easily purchase all their desired experiences in one
-            place.Designed a new feature for tourists to easily purchase all their desired experiences in one place.
-          </p>
-        </div>
-
-        <div class="case-grid">
-          <a class="case-card" href="./universal-bj.html">
-            <img src="./assets/homepage/ubr.png" alt="Universal BJ case study cover" />
-            <h3>Universal BJ</h3>
-            <p>Designed a new feature for tourists to easily purchase all their desired experiences in one place.</p>
-            <div class="case-tags" aria-label="Project type">
-              <span>Mobile App</span>
-              <span>Travel Booking</span>
-              <span>UX Design</span>
+    <section id="work" class="collection" aria-labelledby="selected">
+      <h2 id="selected">Selected work<sup>05</sup></h2>
+      <div class="projects">
+        <article class="slot candy" data-position="0">
+          <a class="project" href="./twofoursix/index.html" target="_blank" rel="noopener" aria-label="TwoFourSix — open the interactive storefront in a new tab">
+            <div class="poster">
+              <div class="card-bar">
+                <div class="bar-fan" aria-hidden="true">
+                  <span class="title-group"><span class="swatch"></span><span class="fan-label">TwoFourSix</span></span>
+                  <span class="out"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+                <div class="bar-open">
+                  <span class="title-group"><span class="swatch"></span><span class="card-num">01</span><h3>TwoFourSix</h3></span>
+                  <span class="out" aria-hidden="true"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+              </div>
+              <div class="window" aria-hidden="true">
+                <span class="window-out"><img src="./assets/icons/open.svg" alt=""></span>
+                <div class="art">
+                  <img class="pouch" src="./assets/home/mango.webp" alt="">
+                  <img class="bird" src="./assets/home/toucan.webp" alt="">
+                  <img class="mascot" src="./assets/home/monkey.webp" alt="">
+                </div>
+              </div>
+              <div class="caption">
+                <div>
+                  <span class="candy-eyebrow">01 · Featured interactive shop</span>
+                  <h3 class="candy-title">TwoFourSix</h3>
+                  <p>Spin a bag of mango gummies, pick a flavor and play a game of catch in this interactive shop.</p>
+                </div>
+                <ul><li>E-commerce</li><li>Interaction design</li></ul>
+              </div>
             </div>
           </a>
-          <a class="case-card" href="./meetpals.html">
-            <img src="./assets/homepage/meetpals.png" alt="Meetpals case study cover" />
-            <h3>Meetpals</h3>
-            <p>A social app that helps international students build career connections and feel at home by reducing networking pressure.</p>
-            <div class="case-tags" aria-label="Project type">
-              <span>Social App</span>
-              <span>Career Networking</span>
-              <span>UX Research</span>
-            </div>
-          </a>
-          <a class="case-card" href="./meispace.html" aria-label="Coohom case study">
-            <img src="./assets/homepage/coohom.png" alt="Coohom case study cover" />
-            <h3>Coohom</h3>
-            <p>A creative content cloud design platform under Qunhe Technology for mass users and corporate customers.</p>
-            <div class="case-tags" aria-label="Project type">
-              <span>AI Commerce</span>
-              <span>Mobile Tool</span>
-              <span>Product Design</span>
-            </div>
-          </a>
-          <a class="case-card" href="./poopup.html" aria-label="Poop Up case study">
-            <img src="./assets/homepage/poopup.png" alt="Poop Up case study cover" />
-            <h3>Poop Up</h3>
-            <p>Designed a new feature for tourists to easily purchase all their desired experiences in one place.</p>
-            <div class="case-tags" aria-label="Project type">
-              <span>Service Design</span>
-              <span>Health Tech</span>
-              <span>Prototype</span>
-            </div>
-          </a>
-        </div>
-      </section>
+        </article>
 
-      <section id="contact" class="contact-section">
-        <h2>Let’s Connect</h2>
-        <div class="contact-links">
-          <a href="mailto:shanezhao.studio@gmail.com">
-            <span>Email</span>
-            <i aria-hidden="true"></i>
+        <article class="slot meet" data-position="-1">
+          <a class="project" href="./meetpals.html">
+            <div class="poster">
+              <div class="card-bar">
+                <div class="bar-fan" aria-hidden="true">
+                  <span class="title-group"><span class="swatch"></span><span class="fan-label">Meetpals</span></span>
+                  <span class="out"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+                <div class="bar-open">
+                  <span class="title-group"><span class="swatch"></span><span class="card-num">02</span><h3>Meetpals</h3></span>
+                  <span class="out" aria-hidden="true"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+              </div>
+              <div class="window" aria-hidden="true">
+                <div class="art">
+                  <span class="phone list">
+                    <img class="screen" src="./assets/meetpals-case/screen-list.png" alt="">
+                    <img class="frame" src="./assets/meetpals-case/iphone-frame.png" alt="">
+                  </span>
+                  <span class="phone detail">
+                    <img class="screen" src="./assets/meetpals-case/screen-detail.png" alt="">
+                    <img class="frame" src="./assets/meetpals-case/iphone-frame.png" alt="">
+                  </span>
+                </div>
+              </div>
+              <div class="caption">
+                <p>Helping international students turn shared interests into career connections, one meetup at a time.</p>
+                <ul><li>Social app</li><li>UX research</li></ul>
+              </div>
+            </div>
           </a>
-          <a href="https://www.linkedin.com/in/chengsheng-zhao/" target="_blank" rel="noreferrer">
-            <span>LinkedIn</span>
-            <i aria-hidden="true"></i>
-          </a>
-        </div>
-      </section>
-    </main>
+        </article>
 
-    <footer>Powered by a lot of coffee ☕️ and true crime podcasts 🎙️</footer>
-    <script src="./script.js"></script>
-  </body>
+        <article class="slot resort" data-position="1">
+          <a class="project" href="./universal-bj.html">
+            <div class="poster">
+              <div class="card-bar">
+                <div class="bar-fan" aria-hidden="true">
+                  <span class="title-group"><span class="fan-label">Universal BJ</span><span class="swatch"></span></span>
+                  <span class="out"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+                <div class="bar-open">
+                  <span class="title-group"><span class="swatch"></span><span class="card-num">03</span><h3>Universal BJ</h3></span>
+                  <span class="out" aria-hidden="true"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+              </div>
+              <div class="window" aria-hidden="true">
+                <div class="art"><img src="./assets/home/universal.webp" alt=""></div>
+              </div>
+              <div class="caption">
+                <p>One booking flow for park tickets, hotel stays and extras at Universal Beijing Resort.</p>
+                <ul><li>Travel booking</li><li>UX design</li></ul>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="slot render" data-position="-2">
+          <a class="project" href="./meispace.html">
+            <div class="poster">
+              <div class="card-bar">
+                <div class="bar-fan" aria-hidden="true">
+                  <span class="title-group"><span class="swatch"></span><span class="fan-label">Coohom</span></span>
+                  <span class="out"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+                <div class="bar-open">
+                  <span class="title-group"><span class="swatch"></span><span class="card-num">04</span><h3>Coohom</h3></span>
+                  <span class="out" aria-hidden="true"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+              </div>
+              <div class="window" aria-hidden="true">
+                <div class="art"><img src="./assets/home/coohom.webp" alt=""></div>
+              </div>
+              <div class="caption">
+                <p>MeiSpace turns a product photo into a styled scene with AI rendering on mobile.</p>
+                <ul><li>AI rendering</li><li>Product design</li></ul>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="slot kit" data-position="2">
+          <a class="project" href="./poopup.html">
+            <div class="poster">
+              <div class="card-bar">
+                <div class="bar-fan" aria-hidden="true">
+                  <span class="title-group"><span class="fan-label">Poop Up</span><span class="swatch"></span></span>
+                  <span class="out"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+                <div class="bar-open">
+                  <span class="title-group"><span class="swatch"></span><span class="card-num">05</span><h3>Poop Up</h3></span>
+                  <span class="out" aria-hidden="true"><img src="./assets/icons/open.svg" alt=""></span>
+                </div>
+              </div>
+              <div class="window" aria-hidden="true">
+                <div class="art"><img src="./assets/home/kit.webp" alt=""></div>
+              </div>
+              <div class="caption">
+                <p>A wearable sensor and companion app that help people with a stoma spot leaks early.</p>
+                <ul><li>Health tech</li><li>Service design</li></ul>
+              </div>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="connect">
+      <h2 id="connect">Let’s connect</h2>
+      <div class="contact-links">
+        <a href="mailto:shanezhao.studio@gmail.com">Email<img src="./assets/icons/open.svg" alt=""></a>
+        <a href="https://www.linkedin.com/in/chengsheng-zhao/" target="_blank" rel="noopener noreferrer">LinkedIn<img src="./assets/icons/open.svg" alt=""></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>Powered by coffee and true crime podcasts.</span>
+    <a href="#top">Back to top<img src="./assets/icons/up.svg" alt=""></a>
+  </footer>
+</body>
 </html>

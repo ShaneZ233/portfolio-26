@@ -2494,3 +2494,23 @@ footer {
     margin-bottom: calc((326px * var(--ms-template-scale)) - 326px);
   }
 }
+
+/* The desktop source has large transparent margins. Use the same trimmed artwork on small screens. */
+@media (max-width: 860px) {
+  .ms-hero { min-height: auto; }
+  .hero-wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding-block: 54px 34px;
+    min-height: auto;
+  }
+  .hero-copy { width: 100%; min-width: 0; }
+  .hero-copy p { max-width: min(431px, 100%); }
+  .hero-art {
+    content: url("./assets/home/coohom.webp");
+    width: min(83%, 365px);
+    justify-self: center;
+    margin: 0;
+    transform: none;
+  }
+}

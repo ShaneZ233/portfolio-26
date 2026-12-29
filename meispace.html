@@ -9,47 +9,21 @@
     />
     <title>MeiSpace | Chengsheng Zhao</title>
     <link rel="stylesheet" href="./meispace.css" />
+    <link rel="stylesheet" href="./navigation.css">
+    <link rel="icon" href="./assets/nav-mark.svg">
   </head>
-  <body>
-    <header class="home-nav">
-      <a class="brand" href="./index.html" aria-label="Chengsheng Zhao homepage">
-        <img src="./assets/nav-mark.svg" alt="" aria-hidden="true" />
-        <span><b>Chengsheng Zhao</b> <em>- UX Designer</em></span>
-      </a>
-      <nav aria-label="Primary navigation">
-        <a href="./index.html#work" aria-label="Work">
-          <span class="nav-label">Work</span>
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-            <path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z" />
-            <path d="M3 12h18" />
-            <path d="M12 12v2" />
-          </svg>
-        </a>
-        <a href="./about.html" aria-label="About">
-          <span class="nav-label">About</span>
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="5" />
-            <path d="M20 21a8 8 0 0 0-16 0" />
-          </svg>
-        </a>
-        <a href="https://drive.google.com/file/d/1ox3oCSII4UHzKFThOGGNk9xDK1VFZd1A/view?usp=sharing" target="_blank" rel="noreferrer" aria-label="Resume">
-          <span class="nav-label">Resume</span>
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
-            <path d="M14 2v4a2 2 0 0 0 2 2h4" />
-            <path d="M10 9H8" />
-            <path d="M16 13H8" />
-            <path d="M16 17H8" />
-          </svg>
-        </a>
-      </nav>
-    </header>
-
-    <a class="project-back" href="./index.html#work" aria-label="Back to case studies">
-      <span aria-hidden="true">&larr;</span>
-      Back
+  <body class="case-page">
+    <header class="portfolio-nav">
+    <a class="signature" href="./index.html" aria-label="Chengsheng Zhao homepage">
+      <img src="./assets/nav-mark.svg" alt="" width="27" height="27">
+      <span>Chengsheng <span class="surname">Zhao</span></span>
     </a>
+    <nav aria-label="Portfolio">
+      <a href="./index.html#work">Work</a>
+      <a href="./about.html">About</a>
+      <a class="resume" href="https://drive.google.com/file/d/1ox3oCSII4UHzKFThOGGNk9xDK1VFZd1A/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume <img src="./assets/icons/open.svg" alt=""></a>
+    </nav>
+  </header>
 
     <main>
       <section class="ms-hero">
@@ -325,12 +299,12 @@
       <section class="section ms-wrap other-section">
         <h2 class="section-kicker">Other works</h2>
         <div class="other-grid">
-          <a class="work-card" href="./index.html">
+          <a class="work-card" href="./universal-bj.html">
             <img src="./assets/other-ubr.png" alt="Universal BJ project thumbnail" />
             <h3>Universal BJ</h3>
             <p>Designed a new feature for tourists to purchase desired experiences in one place.</p>
           </a>
-          <a class="work-card" href="./meispace.html">
+          <a class="work-card" href="./meetpals.html">
             <img src="./assets/other-meetpals.png" alt="Meetpals project thumbnail" />
             <h3>Meetpals</h3>
             <p>A social app that helps international students build career connections and feel at home by reducing networking pressure.</p>

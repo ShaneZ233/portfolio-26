@@ -1999,3 +1999,23 @@ h1 {
     display: none;
   }
 }
+
+/* Keep the original two-screen artwork inside the mobile content column. */
+@media (max-width: 980px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .hero-copy { min-width: 0; }
+  .hero-copy h1 { font-size: clamp(38px, 12vw, 58px); }
+  .hero-text { max-width: min(100%, 431px); }
+  .hero-actions { gap: 10px; max-width: 100%; }
+  .hero-actions .button { font-size: 14px; padding-inline: 14px; }
+  .hero-phones {
+    justify-self: center;
+    width: min(94%, 380px);
+    height: auto;
+    aspect-ratio: 735 / 979;
+    transform: none;
+    margin: 0;
+    background: center / contain no-repeat url("./assets/home/universal.webp");
+  }
+  .hero-phones .phone-crop { display: none; }
+}

@@ -731,7 +731,7 @@ a {
   .overview-grid,
   .prototype-grid,
   .deck-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0,1fr);
     gap: 42px;
   }
 
@@ -826,18 +826,22 @@ a {
   }
 
   .hero-phones {
-    height: 520px;
+    width: min(440px,100%);
+    height: auto;
+    aspect-ratio: 1;
   }
 
   .hero-phone.left {
-    left: -34px;
-    top: 92px;
+    width: 41%;
+    left: 7%;
+    top: 14%;
   }
 
   .hero-phone.right {
-    right: -28px;
+    width: 44%;
+    right: 7%;
     left: auto;
-    top: 6px;
+    top: 1%;
   }
 
   .meta,
@@ -912,4 +916,13 @@ a {
     transform: scale(0.74);
     margin-block: -38px -42px;
   }
+}
+
+@media (max-width: 360px) {
+  .chart-card {
+    transform: scale(.62);
+    margin-bottom: -76px;
+  }
+  .impact-metrics { grid-template-columns: minmax(0,1fr); }
+  .impact-metrics span { min-width: 0; flex: 1; }
 }
